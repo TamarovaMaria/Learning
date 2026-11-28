@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Клавиатура",
+    "category": "tech",
+    "value": 1500,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 2,
+    "title": "Блокнот",
+    "category": "stationery",
+    "value": 200,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 3,
+    "title": "Настольная лампа",
+    "category": "home",
+    "value": 800,
+    "description": "Учебная запись для практикума"
+  }
+]

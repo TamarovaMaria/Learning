@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Мексика",
+    "category": "north-america",
+    "value": 700,
+    "description": "количество видов кактусов в этой стране"
+  },
+  {
+    "id": 2,
+    "title": "Бразилия",
+    "category": "south-america",
+    "value": 260,
+    "description": "количество видов кактусов в этой стране"
+  },
+  {
+    "id": 3,
+    "title": "Мадагаскар",
+    "category": "africa",
+    "value": 1,
+    "description": "количество видов кактусов в этой стране"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Логическая башня",
+    "category": "puzzle",
+    "value": 150,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 2,
+    "title": "Город будущего",
+    "category": "strategy",
+    "value": 600,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 3,
+    "title": "Остров открытий",
+    "category": "adventure",
+    "value": 350,
+    "description": "Учебная запись для практикума"
+  }
+]

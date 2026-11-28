@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Открытая лекция",
+    "category": "lecture",
+    "value": 60,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 2,
+    "title": "Мастерская веба",
+    "category": "workshop",
+    "value": 90,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 3,
+    "title": "Конкурс проектов",
+    "category": "contest",
+    "value": 120,
+    "description": "Учебная запись для практикума"
+  }
+]

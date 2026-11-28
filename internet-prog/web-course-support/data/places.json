@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Музей техники",
+    "category": "museum",
+    "value": 300,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 2,
+    "title": "Парк открытий",
+    "category": "park",
+    "value": 100,
+    "description": "Учебная запись для практикума"
+  },
+  {
+    "id": 3,
+    "title": "Выставка цифрового искусства",
+    "category": "exhibition",
+    "value": 250,
+    "description": "Учебная запись для практикума"
+  }
+]
