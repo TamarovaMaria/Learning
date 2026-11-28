@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Демонстрация HTML и HTTP</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header><h1>Демонстрация HTML и HTTP</h1>
+    <p>Страница для исследования запросов и структуры документа.</p></header>
+  <nav aria-label="Разделы"><a href="#example">Пример</a> <a href="#form">Форма</a></nav>
+  <main>
+    <section id="example"><h2>Пример содержимого</h2>
+      <img src="images/sample.svg" alt="Три книги на полке" width="320">
+      <p>Будущий каталог будет использовать <strong>HTML, CSS и JavaScript</strong>.</p>
+      <ul><li>Структура страницы</li><li>Оформление</li><li>Обработка действий</li></ul>
+      <p><a href="/api/items">Открыть учебный JSON</a> | <a href="/missing">Проверить ответ 404</a></p>
+    </section>
+    <section id="form"><h2>Форма для демонстрации передачи</h2>
+      <p>Используйте вымышленные данные. После отправки сервер покажет параметры, но не сохранит запись.</p>
+      <form action="/echo" method="get">
+        <label for="title">Название записи</label>
+        <input id="title" name="title" required minlength="2" maxlength="80">
+        <label for="category">Категория</label>
+        <select id="category" name="category"><option value="web">Веб</option><option value="graphics">Графика</option></select>
+        <label for="value">Длительность в часах</label>
+        <input id="value" name="value" type="number" min="0.01" max="10000" step="any" required>
+        <button type="submit">Показать переданные данные</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>Учебный пример для первых двух лекций.</p></footer>
+</body>
+</html>

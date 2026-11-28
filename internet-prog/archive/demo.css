@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; line-height: 1.5; max-width: 850px; margin: 24px auto; padding: 0 20px; color: #243a59; }
+nav a { margin-right: 16px; }
+section { margin: 28px 0; }
+img { max-width: 100%; height: auto; }
+label { display: block; margin-top: 12px; }
+input, select, button { font: inherit; padding: 8px; max-width: 100%; box-sizing: border-box; }
+button { display: block; margin-top: 16px; }

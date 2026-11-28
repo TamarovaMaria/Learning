@@ -1,0 +1,5 @@
+string = input("Строка: ")
+print(f"Символов: {len(string)}")
+print(f"Слов: {len(string.split(" "))}")
+print(f"Верхний регистр: {string.upper()}")
+print(f"Нижний регистр: {string.lower()}")

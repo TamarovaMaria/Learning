@@ -1,0 +1,25 @@
+/*2 лаба */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #123c14;
+    background-color: #a6e48c;
+    margin: 20px;
+    padding: 20px;
+}
+
+h1 {
+    color: #267342;
+    font-size: 30px;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+}

@@ -1,0 +1,2 @@
+num1, num2 = int(input("Первое число: ")), int(input("Второе число: "))
+print(f"Сумма: {num1+num2}\nРазность: {num1-num2}\nПроизведение: {num1*num2}\nЧастное: {num1/num2}\nЦелая часть: {int(num1/num2)}\nОстаток: {num1%num2}")

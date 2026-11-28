@@ -1,0 +1,2 @@
+price, amount, discount = int(input("Цена: ")), int(input("Количество: ")), int(input("Скидка: "))
+print(f"Без скидки: {float(price*amount)} руб.\nСкидка: {float((price*amount)/100*discount)} руб.\nК оплате: {float((price*amount)-((price*amount)/100*discount))} руб.")
